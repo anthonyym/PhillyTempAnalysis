@@ -5,7 +5,7 @@ Analysis of Philadelphia temperature data.
 ## Summary
 The period July 2nd to July 4th, 2026 marks the first time in the dataset (since July 1940) with 3 consecutive days where each day's max daily temperature was at least 101°F.
 
-Using a linear trend line, max daily temperatures averaged annually for Philly have increased 62.7°F to 66.0°F, a +3.3°F increase (+1.83C) compared to 1941, an increase of 3.9°F per decade.
+Using a linear trend line, max daily temperatures averaged annually for Philly have increased 62.7°F to 66.0°F, a +3.3°F increase (+1.83C) compared to 1941, an increase of 0.39°F per decade.
 
 
 ## Data Sources
